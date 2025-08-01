@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Will You Be My?</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="center">
+    <div class="heart" onclick="revealMessage(this)">
+      <p id="inner-text" class="heart-text">Click Me ❤️</p>
+    </div>
+    <div class="buttons">
+      <button id="yes">Yes 💕</button>
+      <button id="no">No 😒</button>
+    </div>
+  </div>
+  <audio id="proposal-music" src="song.mp3" preload="auto"></audio>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@latest"></script>
+  <script src="script.js"></script>
+</body>
+</html>

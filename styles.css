@@ -1,0 +1,71 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family:'Poppins',sans-serif;
+  background: linear-gradient(45deg,#ffe5f0,#ffd1dc);
+  animation: bgShift 10s ease-in-out infinite alternate;
+  overflow:hidden;
+}
+@keyframes bgShift {
+  from { background-position:0% 0%; }
+  to { background-position:100% 100%; }
+}
+
+.center {
+  position:relative;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  z-index:2;
+}
+
+.heart {
+  width:200px;
+  height:200px;
+  background: radial-gradient(red,pink);
+  clip-path: polygon(-41% 0,50% 91%,141% 0);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  cursor:pointer;
+  animation: pulse 2s infinite alternate;
+}
+@keyframes pulse { to { transform:scale(1.1); } }
+.heart-text {
+  font-family:'Great Vibes',cursive;
+  font-size:1.4rem;
+  color:rgb(250, 248, 248);
+  opacity:1;
+  text-align:center;
+}
+
+.buttons {
+  margin-top:20px;
+}
+.buttons button {
+  margin:0 10px;
+  padding:12px 22px;
+  font-size:1.1rem;
+  border:none;
+  border-radius:30px;
+  cursor:pointer;
+  transition:transform .3s;
+}
+#yes { background:#e91e63; color:white;}
+#yes:hover { transform:scale(1.1);}
+#no { background:#b9969c; color:#333;}
+#no:hover { transform:scale(1.1); }
+
+.falling-heart {
+  position:absolute;
+  top:-2vh;
+  font-size:2rem;
+  color:rgba(255,182,193,0.8);
+  animation: fall linear forwards;
+  pointer-events:none;
+  z-index:1;
+}
+@keyframes fall {
+  to { transform:translateY(110vh) translateX(10vw); opacity:0; }
+}
